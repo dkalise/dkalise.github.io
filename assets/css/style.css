@@ -280,14 +280,14 @@ section:first-child {
 }
 
 .hero-photo-credit {
-  margin-top: 8px;
-  font-size: 0.72rem;
-  line-height: 1.4;
-  color: var(--text-light);
+  margin-top: 5px;
+  font-size: 0.62rem;
+  line-height: 1.3;
+  color: #a1a1aa;
 }
 
 .hero-photo-credit a {
-  color: var(--text-light);
+  color: #a1a1aa;
   text-decoration: underline;
 }
 
