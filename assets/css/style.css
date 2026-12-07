@@ -197,7 +197,7 @@ section:first-child {
 
 .hero-profile {
   display: grid;
-  grid-template-columns: 1fr 300px;
+  grid-template-columns: 1fr 370px;
   gap: 36px;
   align-items: center;
   padding-bottom: 36px;
@@ -262,7 +262,7 @@ section:first-child {
 .hero-photo-figure {
   margin: 0;
   width: 100%;
-  max-width: 300px;
+  max-width: 370px;
 }
 
 .hero-photo-wrap {
