@@ -259,8 +259,13 @@ section:first-child {
   color: #ffffff;
 }
 
-.hero-photo-wrap {
+.hero-photo-figure {
+  margin: 0;
   width: 220px;
+}
+
+.hero-photo-wrap {
+  width: 100%;
   border-radius: var(--radius);
   overflow: hidden;
   border: 1px solid var(--border);
@@ -270,8 +275,24 @@ section:first-child {
 
 .hero-photo {
   width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
+  height: auto;
+  display: block;
+}
+
+.hero-photo-credit {
+  margin-top: 8px;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--text-light);
+}
+
+.hero-photo-credit a {
+  color: var(--text-light);
+  text-decoration: underline;
+}
+
+.hero-photo-credit a:hover {
+  color: var(--accent);
 }
 
 /* ---------- Two-Column Research Keywords ---------- */
@@ -711,9 +732,9 @@ details.archive-block[open] summary {
     gap: 24px;
   }
 
-  .hero-photo-wrap {
+  .hero-photo-figure {
     order: -1;
-    width: 150px;
+    width: 180px;
   }
 
   .hero-name {
